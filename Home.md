@@ -1,4 +1,7 @@
 # Welcome to the Microbiology on a Micro budget wiki
+__Using halophiles (the cheapest, safest organism ever) to bring microbiology to the high school classroom__
+<img src="https://drive.google.com/uc?id=1lJPOBj9a4HTt0vZ3EfFiMPPpdST0Cj25" width="300"> <br />
+**Carolina Biologicals** [For all your halophile needs](https://www.carolina.com/living-organisms/prokaryotes/archaea-halobacterium/10630.ct?intid=srchredir_halobacterium)
 
 ## Instructors
 * Dr. Cindy Darnell, Postdoctoral Associate at Duke University <br />
@@ -19,8 +22,8 @@ amy.schmid@duke.edu <br />
 
 ## Part 2: _Haloferax mediterranei_ growth curve
 
-<img src="https://drive.google.com/uc?id=1Vhjq-ZHKSXQJsNSVeeWhm5R2F5q2Jlx9" width="500">
-<img src="https://drive.google.com/uc?id=1MQ6QoFK-EneqazVzxsNwiben1QFfk8Ta" width="300"> <br />
+<img src="https://drive.google.com/uc?id=1Vhjq-ZHKSXQJsNSVeeWhm5R2F5q2Jlx9" width="300">
+<img src="https://drive.google.com/uc?id=1MQ6QoFK-EneqazVzxsNwiben1QFfk8Ta" width="200"> <br />
 
 ### Your Data Here!
 * [Excel data file - will download immediately](https://github.com/CindyDarnell/microbio_microbudget/raw/master/workshop_growth_curve.xlsx)
@@ -84,9 +87,9 @@ CFU = colony forming unit
 
 ### Winogradsky columns, or playing with mud <br />
 <img src="https://drive.google.com/uc?id=1DEqWP9HckDMrGKLdebXGUwfn3FNp2iHM" width="300"> <br />
-<img src="https://drive.google.com/uc?id=1eTvd3kecMYlAV_ybJ6qxbYgrPwm7riMM" width="300">
-<img src="https://drive.google.com/uc?id=18Ti5uNrHknAIxlgn3BaEBc_nIMeIs0zf" width="300">
-<img src="https://drive.google.com/uc?id=1wVHZzT8CxPAu69UYns5RcTYKd1al1tbq" width="300"> <br />
+<img src="https://drive.google.com/uc?id=1eTvd3kecMYlAV_ybJ6qxbYgrPwm7riMM" width="200">
+<img src="https://drive.google.com/uc?id=18Ti5uNrHknAIxlgn3BaEBc_nIMeIs0zf" width="200">
+<img src="https://drive.google.com/uc?id=1wVHZzT8CxPAu69UYns5RcTYKd1al1tbq" width="200"> <br />
 
 * [Link to slides from Girls Exploring Science and Technology outreach](https://drive.google.com/file/d/1aukn_jNZNCvIBxHxlK51spL5bBjjq3Rq/view?usp=sharing) <br />
 
@@ -102,8 +105,8 @@ Soft agar plates for measuring swimming distance <br />
 ### Microbial warfare
 
 Plates with antibiotics, stresses, and other halophiles spotted for zones of inhibition <br />
-<img src="https://drive.google.com/uc?id=1Kt56M8YEg5fR6TkFGJrduhJH8KAhWi8X" width="300"> 
-<img src="https://drive.google.com/uc?id=1-aJhS8fH-ZHP8BQ8CyRg02Qm6blcf9iA" width="300"> 
+<img src="https://drive.google.com/uc?id=1Kt56M8YEg5fR6TkFGJrduhJH8KAhWi8X" width="200"> 
+<img src="https://drive.google.com/uc?id=1-aJhS8fH-ZHP8BQ8CyRg02Qm6blcf9iA" width="200"> 
 
 ### DIY growth media
 
@@ -117,9 +120,9 @@ Everything you need to make growth medium from the grocery store <br />
 ## Part 4: Candy Tree of Life
 
 [see Github repository for evolving lesson plan](https://github.com/CindyDarnell/YouAreHere) <br />
-<img src="https://drive.google.com/uc?id=1yp2VsO_oFan9b9S2iIyPVNekNhBIWyUt" width="300"> 
-<img src="https://drive.google.com/uc?id=1eJ-x1TD9iOZ9rpSg-2C3UcN_SR6kFLpg" width="300"> 
-<img src="https://drive.google.com/uc?id=12i3N7Yl3lE79qtnPBPJ9pTmDyYfR1ZKp" width="300"> 
+<img src="https://drive.google.com/uc?id=1yp2VsO_oFan9b9S2iIyPVNekNhBIWyUt" width="500">  <br />
+<img src="https://drive.google.com/uc?id=1eJ-x1TD9iOZ9rpSg-2C3UcN_SR6kFLpg" width="500"> <br />
+<img src="https://drive.google.com/uc?id=12i3N7Yl3lE79qtnPBPJ9pTmDyYfR1ZKp" width="500"> <br />
 
 ***
 
