@@ -1,6 +1,7 @@
 # Welcome to the Microbiology on a Micro budget wiki
 __Using halophiles (the cheapest, safest organism ever) to bring microbiology to the high school classroom__
 <img src="https://drive.google.com/uc?id=1lJPOBj9a4HTt0vZ3EfFiMPPpdST0Cj25" width="300"> <br />
+<br />
 **Carolina Biologicals** [For all your halophile needs](https://www.carolina.com/living-organisms/prokaryotes/archaea-halobacterium/10630.ct?intid=srchredir_halobacterium)
 
 ## Instructors
